@@ -1,0 +1,10 @@
+streamlit
+yfinance
+feedparser
+google-generativeai
+pandas
+plotly
+requests
+openmeteo-requests
+requests-cache
+retry_requests
